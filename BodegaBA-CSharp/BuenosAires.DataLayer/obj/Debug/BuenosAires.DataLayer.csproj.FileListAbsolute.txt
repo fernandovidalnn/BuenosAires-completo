@@ -1,0 +1,28 @@
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\BuenosAires.DataLayer.dll.config
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\BuenosAires.DataLayer.dll
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\BuenosAires.DataLayer.pdb
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\BuenosAires.Model.dll
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\EntityFramework.dll
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\EntityFramework.SqlServer.dll
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\BuenosAires.Model.pdb
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\EntityFramework.xml
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\EntityFramework.SqlServer.xml
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.DataLayer\obj\Debug\BuenosAires.DataLayer.csproj.AssemblyReference.cache
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.DataLayer\obj\Debug\BuenosAires.DataLayer.csproj.CoreCompileInputs.cache
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.DataLayer\obj\Debug\BuenosAi.A5F21D2D.Up2Date
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.DataLayer\obj\Debug\BuenosAires.DataLayer.dll
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.DataLayer\obj\Debug\BuenosAires.DataLayer.pdb
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\BuenosAires.DataLayer.dll.config
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\BuenosAires.DataLayer.dll
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\BuenosAires.DataLayer.pdb
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\BuenosAires.Model.dll
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\EntityFramework.dll
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\EntityFramework.SqlServer.dll
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\BuenosAires.Model.pdb
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\EntityFramework.xml
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.DataLayer\bin\Debug\EntityFramework.SqlServer.xml
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.DataLayer\obj\Debug\BuenosAires.DataLayer.csproj.AssemblyReference.cache
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.DataLayer\obj\Debug\BuenosAires.DataLayer.csproj.CoreCompileInputs.cache
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.DataLayer\obj\Debug\BuenosAires.DataLayer.dll
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.DataLayer\obj\Debug\BuenosAires.DataLayer.pdb
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.DataLayer\obj\Debug\BuenosAi.A5F21D2D.Up2Date

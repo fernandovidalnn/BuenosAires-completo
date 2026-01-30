@@ -1,0 +1,22 @@
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.Model\bin\Debug\BuenosAires.Model.dll
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.Model\bin\Debug\BuenosAires.Model.pdb
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.Model\bin\Debug\EntityFramework.dll
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.Model\bin\Debug\EntityFramework.SqlServer.dll
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.Model\bin\Debug\EntityFramework.xml
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.Model\bin\Debug\EntityFramework.SqlServer.xml
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.Model\obj\Debug\BuenosAires.Model.csproj.AssemblyReference.cache
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.Model\obj\Debug\BuenosAires.Model.csproj.CoreCompileInputs.cache
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.Model\obj\Debug\BuenosAi.DD85F527.Up2Date
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.Model\obj\Debug\BuenosAires.Model.dll
+C:\10. BuenosAires-ConProyectoDataLayer\BodegaBA-CSharp\BuenosAires.Model\obj\Debug\BuenosAires.Model.pdb
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.Model\bin\Debug\BuenosAires.Model.dll
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.Model\bin\Debug\BuenosAires.Model.pdb
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.Model\bin\Debug\EntityFramework.dll
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.Model\bin\Debug\EntityFramework.SqlServer.dll
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.Model\bin\Debug\EntityFramework.xml
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.Model\bin\Debug\EntityFramework.SqlServer.xml
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.Model\obj\Debug\BuenosAires.Model.csproj.AssemblyReference.cache
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.Model\obj\Debug\BuenosAires.Model.csproj.CoreCompileInputs.cache
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.Model\obj\Debug\BuenosAires.Model.dll
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.Model\obj\Debug\BuenosAires.Model.pdb
+C:\BuenosAires\BodegaBA-CSharp\BuenosAires.Model\obj\Debug\BuenosAi.DD85F527.Up2Date

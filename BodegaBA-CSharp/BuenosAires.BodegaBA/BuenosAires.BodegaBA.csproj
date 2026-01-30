@@ -1,0 +1,350 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{F45051A2-3661-44A1-A563-B6C94ABF25D5}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>BuenosAires.BodegaBA</RootNamespace>
+    <AssemblyName>BuenosAires.BodegaBA</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework">
+      <HintPath>..\..\..\..\BuenosAires-001D-2024-04-08\CSharp\BuenosAires\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer">
+      <HintPath>..\..\..\..\BuenosAires-001D-2024-04-08\CSharp\BuenosAires\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Connected Services\ServiceReference1\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\WsAnwoReference\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\WsAutenticacionReference\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\WsGuiaDespachoReference\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\WsProductoReference\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Connected Services\WsStockProductoReference\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="ScAnwo.cs" />
+    <Compile Include="ScAutenticacion.cs" />
+    <Compile Include="ScGuiaDespacho.cs" />
+    <Compile Include="ScProducto.cs" />
+    <Compile Include="ScStockProducto.cs" />
+    <Compile Include="VentanaBuscarID.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VentanaBuscarID.Designer.cs">
+      <DependentUpon>VentanaBuscarID.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VentanaConsultar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VentanaConsultar.Designer.cs">
+      <DependentUpon>VentanaConsultar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VentanaLogin.cs">
+      <SubType>Form</SubType>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="VentanaLogin.designer.cs">
+      <DependentUpon>VentanaLogin.cs</DependentUpon>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Compile>
+    <Compile Include="VentanaPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VentanaPrincipal.Designer.cs">
+      <DependentUpon>VentanaPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="VentanaGuiasDespacho.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VentanaGuiasDespacho.Designer.cs">
+      <DependentUpon>VentanaGuiasDespacho.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="VentanaReservarAnwo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="VentanaReservarAnwo.Designer.cs">
+      <DependentUpon>VentanaReservarAnwo.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="VentanaBuscarID.resx">
+      <DependentUpon>VentanaBuscarID.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VentanaConsultar.resx">
+      <DependentUpon>VentanaConsultar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VentanaLogin.resx">
+      <DependentUpon>VentanaLogin.cs</DependentUpon>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VentanaPrincipal.resx">
+      <DependentUpon>VentanaPrincipal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="VentanaGuiasDespacho.resx">
+      <DependentUpon>VentanaGuiasDespacho.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="VentanaReservarAnwo.resx">
+      <DependentUpon>VentanaReservarAnwo.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Connected Services\ServiceReference1\WsGuiaDespacho.wsdl" />
+    <None Include="Connected Services\ServiceReference1\WsGuiaDespacho.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\ServiceReference1\WsGuiaDespacho1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\ServiceReference1\WsGuiaDespacho2.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsAnwoReference\WsAnwo.wsdl" />
+    <None Include="Connected Services\WsAnwoReference\WsAnwo.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsAnwoReference\WsAnwo1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsAnwoReference\WsAnwo2.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsAutenticacionReference\WsAutenticacion.wsdl" />
+    <None Include="Connected Services\WsAutenticacionReference\WsAutenticacion.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsAutenticacionReference\WsAutenticacion1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsAutenticacionReference\WsAutenticacion2.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsGuiaDespachoReference\WsGuiaDespacho.wsdl" />
+    <None Include="Connected Services\WsGuiaDespachoReference\WsGuiaDespacho.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsGuiaDespachoReference\WsGuiaDespacho1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsGuiaDespachoReference\WsGuiaDespacho2.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsProductoReference\WsProducto.wsdl" />
+    <None Include="Connected Services\WsProductoReference\WsProducto.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsProductoReference\WsProducto1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsProductoReference\WsProducto2.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsProductoReference\WsProducto3.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsStockProductoReference\WsStockProducto.wsdl" />
+    <None Include="Connected Services\WsStockProductoReference\WsStockProducto.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsStockProductoReference\WsStockProducto1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\WsStockProductoReference\WsStockProducto2.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="packages.config" />
+    <None Include="Properties\DataSources\BuenosAires.Model.Producto.datasource" />
+    <None Include="Properties\DataSources\BuenosAires.Model.Respuesta.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BuenosAires.Model\BuenosAires.Model.csproj">
+      <Project>{9a986c84-21d4-4b7b-ae35-bfb92acd2428}</Project>
+      <Name>BuenosAires.Model</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Connected Services\ServiceReference1\" />
+    <WCFMetadataStorage Include="Connected Services\WsAnwoReference\" />
+    <WCFMetadataStorage Include="Connected Services\WsAutenticacionReference\" />
+    <WCFMetadataStorage Include="Connected Services\WsGuiaDespachoReference\" />
+    <WCFMetadataStorage Include="Connected Services\WsProductoReference\" />
+    <WCFMetadataStorage Include="Connected Services\WsStockProductoReference\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsAutenticacionReference\WsAutenticacion.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsAutenticacionReference\configuration91.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsAutenticacionReference\configuration.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsAutenticacionReference\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsProductoReference\WsProducto.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsProductoReference\configuration91.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsProductoReference\configuration.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsProductoReference\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsStockProductoReference\WsStockProducto.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsStockProductoReference\configuration91.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsStockProductoReference\configuration.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsStockProductoReference\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\ServiceReference1\WsGuiaDespacho.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\ServiceReference1\configuration91.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\ServiceReference1\configuration.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\ServiceReference1\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsGuiaDespachoReference\WsGuiaDespacho.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsGuiaDespachoReference\configuration91.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsGuiaDespachoReference\configuration.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsGuiaDespachoReference\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsAnwoReference\WsAnwo.disco" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsAnwoReference\configuration91.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsAnwoReference\configuration.svcinfo" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Connected Services\WsAnwoReference\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
